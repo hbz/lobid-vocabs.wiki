@@ -23,11 +23,11 @@ Mail addresses can be specified as resources from the mailto-URI scheme with `vc
 
 ### Phone and Fax numbers
 
-Phone and fax numbers can be specified as resources from the tel-URI scheme (RFC 3966) with `vcard:tel` and `foaf:phone`. The URI MUST be normalized to the form `tel:\d+-\d+-\d+`. A redable form SHOULD be connected to the tel-resource with `rdf:value`. The type of number can further be specified by types, such as `vcard:Pref`, `vcard:Fax`, `vcard:Voice`. The property is repeatable for multiple numbers.
+Phone and fax numbers can be specified as resources from the tel-URI scheme (RFC 3966) with `vcard:tel` and `foaf:phone`. The URI MUST be normalized to the form `tel:\d+-\d+-\d+`. A readable form SHOULD be connected to the tel-resource with `rdf:value`. The type of number can further be specified by types, such as `vcard:Pref`, `vcard:Fax`, `vcard:Voice`. The property is repeatable for multiple numbers.
 
 ### Location
 
-The geographic location is specified with `geo:location` as resource. The resource MUST have two literal value properties and `geo:long` and `geo:lat`. The resource SHOULD be an URI from the [Geo URI scheme](http://en.wikipedia.org/wiki/Geo_URI) but it can also be a blank node. The resource MUST be of type
+The geographic location is specified with `geo:location` as resource. The resource MUST have two literal value properties (`geo:long` and `geo:lat`). The resource SHOULD be a URI from the [Geo URI scheme](http://en.wikipedia.org/wiki/Geo_URI) but it can also be a blank node. The resource MUST be of type
 `geo:SpatialThing`. The property is repeatable for multiple locations, but it SHOULD only be used once.
 
 ### Opening hours
