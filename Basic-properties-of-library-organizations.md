@@ -7,11 +7,16 @@ Basic properties of libraries and related organizations in lobid are described b
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix lv: <http://purl.org/lobid/lv#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
 ```
 
 ## Basic properties
+
+### ISIL
+
+The ISIL SHOULD (MUST?) be specified as a literal with lv:isil. (Todo: Add regular expression for ISIL.)
 
 ### Homepage
 
