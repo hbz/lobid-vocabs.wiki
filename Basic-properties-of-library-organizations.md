@@ -15,7 +15,7 @@ Basic properties of libraries and related organizations in lobid are described b
 
 ### Homepage
 
-A homepage URL can be specified as HTTP-resource with `foaf:homepage`.  The property is repeatable for multiple homepage, but it SHOULD only be used once.
+A homepage URL can be specified as HTTP-resource with `foaf:homepage` and `vcard:url` (both SHOULD be used).  The property is repeatable for multiple homepages, but it SHOULD only be used once.
 
 ### Mail addresses
 
