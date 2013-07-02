@@ -16,7 +16,7 @@ Basic properties of libraries and related organizations in lobid are described b
 
 ### ISIL
 
-The ISIL SHOULD (MUST?) be specified as a literal with lv:isil. (Todo: Add regular expression for ISIL.)
+The ISIL SHOULD (MUST?) be specified as a literal with lv:isil. The literal should conform to this regular expression: [A-Z]{1,4}-[0-9a-zA-Z:\-/]{1,11} .
 
 ### Homepage
 
