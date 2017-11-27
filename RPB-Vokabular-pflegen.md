@@ -36,6 +36,6 @@ Wie hier zu sehen ist, handelt es sich um die Notation, die mit "Umweltschutz" b
 
 Nun zurück auf die oberste Ebene gehen. Oben wird dargestellt, wo man sich befindet und welches das Original-Repositorium ist. Unten wird angezeigt, dass eine Änderung an diesem Repositorium durchgeführt wurde, die noch nicht im Original-Repositorium ist. Durch Klick auf "New pull request" wird zuerst ein Vergleich der Änderungen dargestellt.
 [[https://github.com/ChristophEwertowski/imagesForWiki/blob/master/commitChange.png]]
-Ein weiterer Klick auf "Create pull request" führt zu einer Seite auf welcher der "Pull request", also eine Änderungsanfrage gestellt werden kann. Auf der rechten Seite sollte mit dem Zahnrad neben "Reviewer" ein hbz-Mitarbeiter ausgewählt werden, z.B. "christophEwertowski" oder aber "acka47" (Adrian Pohl) oder "dr0i" (Pascal Christoph).
+Ein weiterer Klick auf "Create pull request" führt zu einer Seite auf welcher der "Pull request", also eine Änderungsanfrage gestellt werden kann. Auf der rechten Seite sollte mit dem Zahnrad neben "Reviewer" ein hbz-Mitarbeiter ausgewählt werden, z.B. "christophEwertowski" oder aber "acka47" (Adrian Pohl) oder "dr0i" (Pascal Christoph). Für weitere Änderungen einfach die Datei verändern und einen neuen pull request verschicken. Wenn sich alles eingespielt hat, wird sich das hbz aus der Kontrolle und Bestätigung zurückziehen.
 
 
