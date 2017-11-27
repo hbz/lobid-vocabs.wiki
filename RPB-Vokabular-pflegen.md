@@ -7,9 +7,11 @@ Zu Beginn wird das Repositorium "geforked", also eine eigene Arbeitskopie angele
 
 
 [[https://github.com/ChristophEwertowski/imagesForWiki/blob/master/fork.png]]
+
 Dafür auf den Button "Fork" klicken.
 
 [[https://github.com/ChristophEwertowski/imagesForWiki/blob/master/notationFehlt.png]]
+
 Nun wird die Datei rpb.ttl geöffnet. Dort fehlt die Notation "582010" mit dem Schlagwort "Klimaschutz". Es muss also ein neuer Eintrag angelegt werden. Mit Klick auf den Stift lässt sich die Datei auf GitHub bearbeiten. Als Vorlage für den neuen Eintrag kann man sich die anderen Einträge zum Beispiel nehmen. Der Eintrag müsste folgendermaßen aussehen:
 ```
 <http://purl.org/lobid/rpb#n582010>
@@ -31,6 +33,7 @@ Die Bedeutung dieses Abschnittes lässt sich wie folgt "übersetzen": Die URL be
 ```
 Wie hier zu sehen ist, handelt es sich um die Notation, die mit "Umweltschutz" benannt wird. Wenn "Klimaschutz" ein Teil von "Umweltschutz" ist, sollte es auch ausgedrückt werden. Dazu `<http://purl.org/lobid/rpb#n582010>` unter `skos:narrower` einfügen. Nach der Bearbeitung wird eine Benennung der Änderungen verlangt, z.B. Aktualisierung-20171128. Die Änderungen bestätigen. 
 [[https://github.com/ChristophEwertowski/imagesForWiki/blob/master/openPullRequestFromForkedRepo.png]]
+
 Nun zurück auf die oberste Ebene gehen. Oben wird dargestellt, wo man sich befindet und welches das Original-Repositorium ist. Unten wird angezeigt, dass eine Änderung an diesem Repositorium durchgeführt wurde, die noch nicht im Original-Repositorium ist. Durch Klick auf "New pull request" wird zuerst ein Vergleich der Änderungen dargestellt.
 [[https://github.com/ChristophEwertowski/imagesForWiki/blob/master/commitChange.png]]
 Ein weiterer Klick auf "Create pull request" führt zu einer Seite auf welcher der "Pull request", also eine Änderungsanfrage gestellt werden kann. Auf der rechten Seite sollte mit dem Zahnrad neben "Reviewer" ein hbz-Mitarbeiter ausgewählt werden, z.B. "christophEwertowski" oder aber "acka47" (Adrian Pohl) oder "dr0i" (Pascal Christoph).
