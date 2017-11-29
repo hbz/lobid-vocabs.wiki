@@ -31,10 +31,18 @@ Die Bedeutung dieses Abschnittes lässt sich wie folgt "übersetzen": Die URL be
     skos:notation "rpb582000" ;
     skos:prefLabel "Umweltschutz"@de .
 ```
-Wie hier zu sehen ist, handelt es sich um die Notation, die mit "Umweltschutz" benannt wird. Wenn "Klimaschutz" ein Teil von "Umweltschutz" ist, sollte es auch ausgedrückt werden. Dazu `<http://purl.org/lobid/rpb#n582010>` unter `skos:narrower` einfügen. Nach der Bearbeitung wird eine Benennung der Änderungen verlangt, z.B. Aktualisierung-20171128. Die Änderungen bestätigen. 
+Wie hier zu sehen ist, handelt es sich um die Notation, die mit "Umweltschutz" benannt wird. Wenn "Klimaschutz" ein Teil von "Umweltschutz" ist, sollte es auch ausgedrückt werden. Dazu `<http://purl.org/lobid/rpb#n582010>` unter `skos:narrower` einfügen. 
+
+[[https://github.com/ChristophEwertowski/imagesForWiki/blob/master/commitMessage.png]]
+
+Nach der Bearbeitung sollte eine sprechende Benennung der Änderungen eingegeben werden, z.B. Aktualisierung-20171129. Die Änderungen bestätigen. 
+
+[[https://github.com/ChristophEwertowski/imagesForWiki/blob/master/navigateToTopOfRepository.png]]
+Auf der linken Seite befindet sich die Angabe des Pfades im Repositorium, in diesem Fall "lobid-vocabs/rpb/rpb.ttl". Durch Klick auf "lobid-vocabs" zurück auf die oberste Ebene gehen. 
+
 [[https://github.com/ChristophEwertowski/imagesForWiki/blob/master/openPullRequestFromForkedRepo.png]]
 
-Nun zurück auf die oberste Ebene gehen. Oben wird dargestellt, wo man sich befindet und welches das Original-Repositorium ist. Unten wird angezeigt, dass eine Änderung an diesem Repositorium durchgeführt wurde, die noch nicht im Original-Repositorium ist. Durch Klick auf "New pull request" wird zuerst ein Vergleich der Änderungen dargestellt.
+Oben wird dargestellt, wo man sich befindet und welches das Original-Repositorium ist. Unten wird angezeigt, dass eine Änderung an diesem Repositorium durchgeführt wurde, die noch nicht im Original-Repositorium ist. Durch Klick auf "New pull request" wird zuerst ein Vergleich der Änderungen dargestellt.
 [[https://github.com/ChristophEwertowski/imagesForWiki/blob/master/commitChange.png]]
 Ein weiterer Klick auf "Create pull request" führt zu einer Seite auf welcher der "Pull request", also eine Änderungsanfrage gestellt werden kann. Auf der rechten Seite sollte mit dem Zahnrad neben "Reviewer" ein hbz-Mitarbeiter ausgewählt werden, z.B. "christophEwertowski" oder aber "acka47" (Adrian Pohl) oder "dr0i" (Pascal Christoph). Für weitere Änderungen einfach die Datei verändern und einen neuen pull request verschicken. Wenn sich alles eingespielt hat, wird sich das hbz aus der Kontrolle und Bestätigung zurückziehen.
 
